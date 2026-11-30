@@ -8,6 +8,14 @@ terraform {
   }
 }
 
+backend "s3" {
+    bucket = "S3-bucket"
+    key    = "ec2-demo/terraform.tfstate"
+    region = "us-east-1"
+  }
+}
+
+
 provider "aws" {
   region = "us-east-1" 
 }
