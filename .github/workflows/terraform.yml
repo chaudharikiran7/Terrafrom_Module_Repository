@@ -12,7 +12,7 @@ jobs:
 
     steps:
     - name: Checkout Code
-      uses: actions/actions/checkout@v4
+      uses: actions/checkout@v4
 
     # Downloads and installs the Terraform CLI engine on the runner
     - name: Setup Terraform
